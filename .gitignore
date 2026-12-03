@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.torch_extensions/
+output/
+/data/kgicl_aligned/
+/data/ingram/**/processed/
