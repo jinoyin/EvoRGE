@@ -8,16 +8,41 @@ EvoRGE adapts a pretrained knowledge graph backbone for inductive entity predict
 
 ## Setup
 
-Use Linux, Bash, Python 3.10, a CUDA-capable NVIDIA GPU, and a C++ compiler with a CUDA toolkit compatible with the PyTorch build. Build tools including `nvcc` and `ninja` must be available to PyTorch. The commands below install the Python dependencies for the CUDA 12.1 PyTorch build.
+Use Linux x86-64 with Bash, Conda, and an NVIDIA GPU with a compatible driver. The four NL-0 GPU smoke tests ran in the `trix_safe` Conda environment on an NVIDIA H800. The environment uses Python 3.10, PyTorch 2.1.0 CUDA 12.1 wheels (`cu121`), PyG 2.4.0, and CUDA Toolkit 12.8 to compile the extensions.
+
+### Create the Conda environment
+
+Run these commands from the repository root.
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install torch==2.1.0 --index-url https://download.pytorch.org/whl/cu121
-python -m pip install torch-scatter==2.1.2 torch-sparse==0.6.18 \
-  --find-links https://data.pyg.org/whl/torch-2.1.0+cu121.html
+conda create --name trix_safe --override-channels \
+  -c nvidia/label/cuda-12.8.1 -c nvidia -c conda-forge \
+  python=3.10 pip cuda-toolkit=12.8.1 cuda-version=12.8 \
+  gcc_linux-64=11.4 gxx_linux-64=11.4
+conda activate trix_safe
+export CUDA_HOME="$CONDA_PREFIX"
+```
+
+### Install PyTorch and the Python dependencies
+
+Use matching CUDA 12.1 wheels for PyTorch, `torch-scatter`, and `torch-sparse`. The CUDA Toolkit installed above supplies `nvcc` for compiling the custom kernels.
+
+```bash
+python -m pip install torch==2.1.0+cu121 --index-url https://download.pytorch.org/whl/cu121
+python -m pip install --no-index --no-deps \
+  --find-links https://data.pyg.org/whl/torch-2.1.0+cu121.html \
+  torch-scatter==2.1.2+pt21cu121 torch-sparse==0.6.18+pt21cu121
 python -m pip install -r requirements.txt
 ```
+
+Check the compiler and confirm that PyTorch can see the GPU.
+
+```bash
+nvcc --version
+python -c 'import torch, torch_geometric, torch_scatter, torch_sparse; assert torch.cuda.is_available(); print(torch.__version__, torch_geometric.__version__, torch.cuda.get_device_name(0))'
+```
+
+For upstream background on PyTorch and PyG dependencies and `rspmm` compilation, see the [ULTRA installation guide](https://github.com/DeepGraphLearning/ULTRA#installation).
 
 ## NL demos
 
