@@ -31,9 +31,9 @@ The defaults follow the four main launchers. All use embedding grouping, LoRA ra
 | Backbone | Experts | Evaluation batch size | Linear, Embedding, LayerNorm sigma | Seeds |
 | --- | ---: | ---: | --- | --- |
 | KG-ICL-6L | 8 | 64 | 0.03, 0.10, 0.03 | 1024 |
-| MOTIF | 16 | 512 | 0.10, 0.10, 0.10 | 1024 |
+| MOTIF | 8/16 | 512 | 0.10, 0.10, 0.10/0.03, 0.10, 0.03 | 1024 |
 | TRIX | 8 | 32 | 0.03, 0.10, 0.03 | 1024 |
-| ULTRA | 8 | 512 | 0.03, 0.10, 0.03 | 2048, 4096 |
+| ULTRA | 8 | 512 | 0.03, 0.10, 0.03 | 1024 |
 
 TRIX uses the main launcher's batch default. Set `BATCH_SIZE=256` to match the earlier NL runs, or `BATCH_SIZE=1024` to use the original large-batch launcher setting. Set `SEED` for one seed or `SEEDS="2048 4096"` for an ULTRA seed list. `--save-path` selects an output directory. By default, runs write metrics, routing, per-expert CMA histories and LoRA adapters under `output/`.
 
