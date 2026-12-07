@@ -8,18 +8,18 @@ EvoRGE adapts a pretrained knowledge graph backbone for inductive entity predict
 
 ## Setup
 
-Use Linux x86-64 with Bash, Conda, and an NVIDIA GPU with a compatible driver. The four NL-0 GPU smoke tests ran in the `trix_safe` Conda environment on an NVIDIA H800. The environment uses Python 3.10, PyTorch 2.1.0 CUDA 12.1 wheels (`cu121`), PyG 2.4.0, and CUDA Toolkit 12.8 to compile the extensions.
+Use Linux x86-64 with Bash, Conda, and an NVIDIA GPU with a compatible driver. The four NL-0 GPU smoke tests ran on an NVIDIA H800. The environment uses Python 3.10, PyTorch 2.1.0 CUDA 12.1 wheels (`cu121`), PyG 2.4.0, and CUDA Toolkit 12.8 to compile the extensions.
 
 ### Create the Conda environment
 
 Run these commands from the repository root.
 
 ```bash
-conda create --name trix_safe --override-channels \
+conda create --name evorge --override-channels \
   -c nvidia/label/cuda-12.8.1 -c nvidia -c conda-forge \
   python=3.10 pip cuda-toolkit=12.8.1 cuda-version=12.8 \
   gcc_linux-64=11.4 gxx_linux-64=11.4
-conda activate trix_safe
+conda activate evorge
 export CUDA_HOME="$CONDA_PREFIX"
 ```
 
