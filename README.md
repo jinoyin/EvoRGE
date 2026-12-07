@@ -2,6 +2,10 @@
 
 EvoRGE adapts a pretrained knowledge graph backbone for inductive entity prediction. It clusters VALID relations using backbone embeddings and fits a LoRA expert for each group with diagonal CMA-ES. CMA-ES uses filtered log-discount as its fitness, and the run selects expert checkpoints by VALID MRR. The selected experts are routed to TEST queries using the backbone's relation representations.
 
+## Architecture
+
+![EvoRGE architecture showing relation-grouped CMA-ES adaptation and query-conditioned expert routing](assets/architecture.png)
+
 ## Setup
 
 Use Linux, Bash, Python 3.10, a CUDA-capable NVIDIA GPU, and a C++ compiler with a CUDA toolkit compatible with the PyTorch build. Build tools including `nvcc` and `ninja` must be available to PyTorch. The commands below install the Python dependencies for the CUDA 12.1 PyTorch build.
