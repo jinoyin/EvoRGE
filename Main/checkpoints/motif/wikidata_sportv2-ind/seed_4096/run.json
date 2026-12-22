@@ -1,0 +1,104 @@
+{
+  "arguments": {
+    "dataset": "LocalIngram",
+    "version": "wikidata_sportv2-ind",
+    "checkpoint": "backbones/motif/ckpts/motif_3g.pth",
+    "rank": 2,
+    "alpha": 2.0,
+    "save_path": "Main/checkpoints/motif/wikidata_sportv2-ind/seed_4096",
+    "device": null,
+    "eval_run": null,
+    "fallback_run": null,
+    "data_root": "data",
+    "batch_size": null,
+    "num_experts": 8,
+    "grouping": "embedding",
+    "probe_count": 24,
+    "probe_scale": 1.0,
+    "generations": 75,
+    "population_size": 6,
+    "seed": 4096,
+    "group_seed": null,
+    "random_group_sizes": null,
+    "linear_sigma": 0.03,
+    "embedding_sigma": 0.1,
+    "layernorm_sigma": 0.03,
+    "eval_test": true
+  },
+  "config": {
+    "output_dir": "output",
+    "dataset": {
+      "class": "LocalIngram",
+      "root": "data",
+      "version": "wikidata_sportv2-ind"
+    },
+    "model": {
+      "class": "MOTIF",
+      "relation_model": {
+        "class": "HCNet",
+        "input_dim": 64,
+        "hidden_dims": [
+          64,
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "short_cut": true,
+        "use_triton": true,
+        "aggregate_func": "sum"
+      },
+      "entity_model": {
+        "class": "IndNBFNet",
+        "input_dim": 64,
+        "hidden_dims": [
+          64,
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "message_func": "distmult",
+        "aggregate_func": "sum",
+        "short_cut": true,
+        "layer_norm": true,
+        "use_triton": true
+      }
+    },
+    "task": {
+      "name": "InductiveInference",
+      "num_negative": 256,
+      "strict_negative": true,
+      "adversarial_temperature": 1,
+      "metric": [
+        "mr",
+        "mrr",
+        "hits@1",
+        "hits@3",
+        "hits@10",
+        "hits@10_50",
+        "log-discount"
+      ]
+    },
+    "optimizer": {
+      "class": "AdamW",
+      "lr": 0.0005
+    },
+    "train": {
+      "gpus": [
+        0
+      ],
+      "batch_size": 512,
+      "num_epoch": 0,
+      "log_interval": 100,
+      "batch_per_epoch": null
+    },
+    "checkpoint": "backbones/motif/ckpts/motif_3g.pth"
+  },
+  "checkpoint": "backbones/motif/ckpts/motif_3g.pth",
+  "checkpoint_sha256": "0f2e4f7d21e01dc7c54d10b0db1a5de55c467a76f4ea2708f3ce6556a7654f8c",
+  "fitness": "log-discount",
+  "objective": "mrr"
+}

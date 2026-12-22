@@ -1,0 +1,67 @@
+{
+  "dataset": {
+    "class": "CoDExSmall"
+  },
+  "model": {
+    "class": "MOTIF",
+    "relation_model": {
+      "class": "HCNet",
+      "input_dim": 64,
+      "hidden_dims": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "short_cut": true,
+      "use_triton": true,
+      "aggregate_func": "sum"
+    },
+    "entity_model": {
+      "class": "IndNBFNet",
+      "input_dim": 64,
+      "hidden_dims": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "message_func": "distmult",
+      "aggregate_func": "sum",
+      "short_cut": true,
+      "layer_norm": true,
+      "use_triton": true
+    }
+  },
+  "task": {
+    "name": "TransductiveInference",
+    "num_negative": 256,
+    "strict_negative": true,
+    "adversarial_temperature": 1,
+    "metric": [
+      "mr",
+      "mrr",
+      "hits@1",
+      "hits@3",
+      "hits@10",
+      "hits@10_50"
+    ]
+  },
+  "train": {
+    "gpus": [
+      0
+    ],
+    "batch_size": 16,
+    "num_epoch": 1,
+    "log_interval": 100,
+    "batch_per_epoch": 4000
+  },
+  "optimizer": {
+    "class": "AdamW",
+    "lr": 0.0005
+  }
+}

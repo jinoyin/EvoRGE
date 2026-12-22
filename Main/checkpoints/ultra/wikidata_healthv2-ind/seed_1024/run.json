@@ -1,0 +1,105 @@
+{
+  "arguments": {
+    "dataset": "LocalIngram",
+    "version": "wikidata_healthv2-ind",
+    "checkpoint": "backbones/ultra/ckpts/ultra_4g.pth",
+    "rank": 2,
+    "alpha": 2.0,
+    "save_path": "Main/checkpoints/ultra/wikidata_healthv2-ind/seed_1024",
+    "device": null,
+    "eval_run": null,
+    "fallback_run": null,
+    "fallback_root": null,
+    "pretrained_fallback": false,
+    "data_root": "data",
+    "batch_size": 512,
+    "num_experts": 8,
+    "grouping": "embedding",
+    "probe_count": 24,
+    "probe_scale": 1.0,
+    "generations": 75,
+    "population_size": 6,
+    "seed": 1024,
+    "group_seed": null,
+    "random_group_sizes": null,
+    "linear_sigma": 0.03,
+    "embedding_sigma": 0.1,
+    "layernorm_sigma": 0.03,
+    "eval_test": true
+  },
+  "config": {
+    "output_dir": "output",
+    "dataset": {
+      "class": "LocalIngram",
+      "root": "data",
+      "version": "wikidata_healthv2-ind"
+    },
+    "model": {
+      "class": "Ultra",
+      "relation_model": {
+        "class": "RelNBFNet",
+        "input_dim": 64,
+        "hidden_dims": [
+          64,
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "message_func": "distmult",
+        "aggregate_func": "sum",
+        "short_cut": true,
+        "layer_norm": true
+      },
+      "entity_model": {
+        "class": "EntityNBFNet",
+        "input_dim": 64,
+        "hidden_dims": [
+          64,
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "message_func": "distmult",
+        "aggregate_func": "sum",
+        "short_cut": true,
+        "layer_norm": true
+      }
+    },
+    "task": {
+      "name": "InductiveInference",
+      "num_negative": 256,
+      "strict_negative": true,
+      "adversarial_temperature": 1,
+      "metric": [
+        "mr",
+        "mrr",
+        "hits@1",
+        "hits@3",
+        "hits@10",
+        "hits@10_50",
+        "log-discount"
+      ]
+    },
+    "optimizer": {
+      "class": "AdamW",
+      "lr": 0.0005
+    },
+    "train": {
+      "gpus": [
+        0
+      ],
+      "batch_size": 512,
+      "num_epoch": 0,
+      "log_interval": 100,
+      "batch_per_epoch": null
+    },
+    "checkpoint": "backbones/ultra/ckpts/ultra_4g.pth"
+  },
+  "checkpoint": "backbones/ultra/ckpts/ultra_4g.pth",
+  "fitness": "log-discount",
+  "objective": "mrr"
+}

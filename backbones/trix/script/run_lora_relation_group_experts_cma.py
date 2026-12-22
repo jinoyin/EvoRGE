@@ -509,7 +509,10 @@ def evaluate_test(cfg, model, adapter, state, valid, data, filtered, routing, ex
     adapter.set_vector(np.zeros(adapter.dimension))
     centers = routing.get("embedding_centers")
     routes = valid_routes
-    if centers is not None:
+    saved_test_routes = routing.get("test_relation_to_expert")
+    if saved_test_routes is not None:
+        routes = {int(relation): group for relation, group in saved_test_routes.items()}
+    elif centers is not None:
         message_relations = set(data.edge_type.unique().tolist())
         supported = [relation for relation in partitions if relation in message_relations]
         routes = {}

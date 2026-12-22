@@ -415,11 +415,15 @@ def resolve_fallback(model, adapter, state, valid, args, expert_dir):
 def evaluate_test(model, adapter, state, valid, test, routing, expert_dir, args):
     valid_routes = {int(relation): group for relation, group in routing["relation_to_expert"].items()}
     checkpoints = routing["expert_checkpoints"]
+    pretrained_fallback = routing.get("fallback") == "pretrained" and args.fallback_run is None
     partitions = relation_rows(test)
     adapter.set_vector(np.zeros(adapter.dimension))
     centers = routing.get("embedding_centers")
     routes = valid_routes
-    if centers is not None:
+    saved_test_routes = routing.get("test_relation_to_expert")
+    if saved_test_routes is not None:
+        routes = {int(relation): group for relation, group in saved_test_routes.items()}
+    elif centers is not None:
         msg_relations = set(test.kg.background[:, 1].tolist())
         supported = [relation for relation in partitions if relation in msg_relations]
         routes = {}
@@ -441,10 +445,11 @@ def evaluate_test(model, adapter, state, valid, test, routing, expert_dir, args)
         "baseline_test_metrics": metrics(baseline),
         "pretrained_fallback_test_metrics": metrics(routed),
         "test_expert_triples": covered // 2,
-        "test_single_lora_triples": (len(ranks) - covered) // 2,
+        "test_single_lora_triples": 0 if pretrained_fallback else (len(ranks) - covered) // 2,
+        "test_pretrained_fallback_triples": (len(ranks) - covered) // 2 if pretrained_fallback else 0,
         "test_expert_triples_by_id": {group: len(rows) // 2 for group, rows in groups.items()},
     }
-    if covered < len(ranks):
+    if covered < len(ranks) and not pretrained_fallback:
         rows = np.sort(np.concatenate([rows for relation, rows in partitions.items() if relation not in routes]))
         checkpoint = resolve_fallback(model, adapter, state, valid, args, expert_dir)
         LOGGER.info("TEST fallback %s", checkpoint)

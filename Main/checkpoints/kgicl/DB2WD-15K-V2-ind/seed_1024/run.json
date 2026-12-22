@@ -1,0 +1,42 @@
+{
+  "model": "KG-ICL-6L",
+  "arguments": {
+    "dataset": "DB2WD-15K-V2",
+    "version": "ind",
+    "save_path": "Main/checkpoints/kgicl/DB2WD-15K-V2-ind/seed_1024",
+    "checkpoint": "backbones/kgicl/checkpoint/KG-ICL-6L/model_best.tar",
+    "data_root": "data/kgicl_aligned",
+    "device": null,
+    "use_rspmm": true,
+    "batch_size": 64,
+    "shot": 5,
+    "eval_run": null,
+    "fallback_run": null,
+    "eval_test": true,
+    "num_experts": 8,
+    "grouping": "embedding",
+    "probe_count": 24,
+    "probe_scale": 1.0,
+    "group_seed": null,
+    "random_group_sizes": null,
+    "rank": 2,
+    "alpha": 2.0,
+    "linear_sigma": 0.03,
+    "embedding_sigma": 0.1,
+    "layernorm_sigma": 0.03,
+    "generations": 75,
+    "population_size": 6,
+    "seed": 1024
+  },
+  "checkpoint": "backbones/kgicl/checkpoint/KG-ICL-6L/model_best.tar",
+  "checkpoint_sha256": "80f885ffa2c0175cd6ed829af99ae45177fdb5f77302c7648591bbdf62bc1c81",
+  "pretraining_protocol": "legacy/unverified",
+  "evaluation_protocol": "kgicl-aligned-v1",
+  "backend": "rspmm",
+  "query_sha256": {
+    "valid": "b76e7d2776d1a1532bff1ca58b2eccc34497d22e43a824ce16fb194a8dba2a9b",
+    "test": "d7f1bf5f08d7795168325cc2cb19d3c5915401fdbeba2d235b8c3d95896a6d8c"
+  },
+  "fitness": "log-discount",
+  "objective": "mrr"
+}

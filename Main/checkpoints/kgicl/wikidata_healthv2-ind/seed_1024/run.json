@@ -1,0 +1,42 @@
+{
+  "model": "KG-ICL-6L",
+  "arguments": {
+    "dataset": "wikidata_healthv2",
+    "version": "ind",
+    "save_path": "Main/checkpoints/kgicl/wikidata_healthv2-ind/seed_1024",
+    "checkpoint": "backbones/kgicl/checkpoint/KG-ICL-6L/model_best.tar",
+    "data_root": "data/kgicl_aligned",
+    "device": null,
+    "use_rspmm": true,
+    "batch_size": 64,
+    "shot": 5,
+    "eval_run": null,
+    "fallback_run": null,
+    "eval_test": true,
+    "num_experts": 8,
+    "grouping": "embedding",
+    "probe_count": 24,
+    "probe_scale": 1.0,
+    "group_seed": null,
+    "random_group_sizes": null,
+    "rank": 2,
+    "alpha": 2.0,
+    "linear_sigma": 0.03,
+    "embedding_sigma": 0.1,
+    "layernorm_sigma": 0.03,
+    "generations": 75,
+    "population_size": 6,
+    "seed": 1024
+  },
+  "checkpoint": "backbones/kgicl/checkpoint/KG-ICL-6L/model_best.tar",
+  "checkpoint_sha256": "80f885ffa2c0175cd6ed829af99ae45177fdb5f77302c7648591bbdf62bc1c81",
+  "pretraining_protocol": "legacy/unverified",
+  "evaluation_protocol": "kgicl-aligned-v1",
+  "backend": "rspmm",
+  "query_sha256": {
+    "valid": "0600ff630bbc0a3edd6bc382def7e07d7165c3e85c1157a0e36493276289820c",
+    "test": "e559344a25a4d75e1c7fe3ce10fe61c962cde93528112b92272525f2e518641d"
+  },
+  "fitness": "log-discount",
+  "objective": "mrr"
+}

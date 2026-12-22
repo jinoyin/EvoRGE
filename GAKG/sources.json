@@ -1,0 +1,694 @@
+{
+  "sources": {
+    "fb237_v3_ind": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_fb237_v3_ind_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "801409ca97457422075fab083a87ab005da5474e938423be4ba8f36102cc11d1"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/fb237_v3_ind/best_checkpoint.pth",
+        "sha256": "ce438243abfbf8202227486ad0344df736a4cc3fda52ac75079607001c5efab9",
+        "epoch": 1,
+        "config": "configs/motif/fb237_v3_ind.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/fb237_v3_ind/best_checkpoint.pth",
+        "sha256": "6be1635cc3ad32acec0b890fe189e87cdbcf1122863bdd86be04104564c7e36f",
+        "epoch": 1,
+        "config": "configs/trix/fb237_v3_ind.json"
+      },
+      "native_data": "data/native_sources/fb237_v3_ind",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/FB15k237Inductive_v3/best_checkpoint.pth",
+        "sha256": "35ec78bfd69080bfcf5878f4ba0f4f6291ac37c2e44e214941c25b2000cb49df",
+        "name": "FB15k237Inductive_v3",
+        "class": "FB15k237Inductive",
+        "version": "v3",
+        "epochs": 1,
+        "batches_per_epoch": null,
+        "data": "data/native_sources/fb237_v3_ind",
+        "original_raw_available": false
+      }
+    },
+    "FB15K-237-10": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_FB15K-237-10_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "cc205e74d1d3781f87a13b71a1a7093d4d54c5e669bb013bff22ecd713fdc685"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/FB15K-237-10/best_checkpoint.pth",
+        "sha256": "b7f4bf54672986185ae2bcd01aa98843ada5d06f1e2f876109b2cda5e62a899c",
+        "epoch": 1,
+        "config": "configs/motif/FB15K-237-10.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/FB15K-237-10/best_checkpoint.pth",
+        "sha256": "bc7ef042d4e1e6ed4bf84a5f8e137aaaa10e98b695455015ceb8b215d2b1fde1",
+        "epoch": 1,
+        "config": "configs/trix/FB15K-237-10.json"
+      },
+      "native_data": "data/native_sources/FB15K-237-10",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/FB15k237_10/best_checkpoint.pth",
+        "sha256": "3d3f7edf08bc783c6052012732e5e3cc07a189a59294ed8b38be6a731d1659f6",
+        "name": "FB15k237_10",
+        "class": "FB15k237_10",
+        "version": null,
+        "epochs": 1,
+        "batches_per_epoch": null,
+        "data": "data/native_sources/FB15K-237-10",
+        "original_raw_available": true
+      }
+    },
+    "nell_v1_ind": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_nell_v1_ind_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "0946feb5d2e5ddfae3376d937ebc998edb4e7c38f3cf605341e02547b38b6a16"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/nell_v1_ind/best_checkpoint.pth",
+        "sha256": "e9e9ad8496fdd1d6de1c61bbe69d5993c88c68419afaf73db2a3f064fa8ab968",
+        "epoch": 3,
+        "config": "configs/motif/nell_v1_ind.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/nell_v1_ind/best_checkpoint.pth",
+        "sha256": "bac0662463badfbb2e07e3379a68a999f1a5cd55569bd1f5cca90271194b76c3",
+        "epoch": 3,
+        "config": "configs/trix/nell_v1_ind.json"
+      },
+      "native_data": "data/native_sources/nell_v1_ind",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/NELLInductive_v1/best_checkpoint.pth",
+        "sha256": "f0222c1ec54f993efb151444d1d005d6ad2ebc0fb3042ae5281239f669aba81b",
+        "name": "NELLInductive_v1",
+        "class": "NELLInductive",
+        "version": "v1",
+        "epochs": 3,
+        "batches_per_epoch": null,
+        "data": "data/native_sources/nell_v1_ind",
+        "original_raw_available": true
+      }
+    },
+    "nell_v2_ind": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_nell_v2_ind_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "d8f1dba90944d4ad2761088c42a9199e107fb9e627b3d79c6b4b11bb439d430f"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/nell_v2_ind/best_checkpoint.pth",
+        "sha256": "79ab6131d231ec2b412fc2f830c4bf1b4f575c7e3d7099c6392250c2621d70ca",
+        "epoch": 3,
+        "config": "configs/motif/nell_v2_ind.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/nell_v2_ind/best_checkpoint.pth",
+        "sha256": "6bcdaa8a395ed04fcbc7c9e15172a66ebd03bdf2ad8651a75f4861e92fe92c5d",
+        "epoch": 2,
+        "config": "configs/trix/nell_v2_ind.json"
+      },
+      "native_data": "data/native_sources/nell_v2_ind",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/NELLInductive_v2/best_checkpoint.pth",
+        "sha256": "671c50365032cd048d3ad9a87b71b89ebb1bd7e94e8aa59b61f16b977d177f8d",
+        "name": "NELLInductive_v2",
+        "class": "NELLInductive",
+        "version": "v2",
+        "epochs": 3,
+        "batches_per_epoch": null,
+        "data": "data/native_sources/nell_v2_ind",
+        "original_raw_available": false
+      }
+    },
+    "FB15K-237-20": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_FB15K-237-20_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "5a9564ebf4c3a83d787e1ceb7fdf1a8d3eda8f97c4c20e39b0293ae76b1d6914"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/FB15K-237-20/best_checkpoint.pth",
+        "sha256": "f110edcd08ec34053bedc831f51a27a09dc3b4f0677cf60dcf05d8bf12213c81",
+        "epoch": 1,
+        "config": "configs/motif/FB15K-237-20.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/FB15K-237-20/best_checkpoint.pth",
+        "sha256": "2fd7e56f5378df033be94ef878a2057cff25ef89f4f13d6339d314b3102d0726",
+        "epoch": 1,
+        "config": "configs/trix/FB15K-237-20.json"
+      },
+      "native_data": "data/native_sources/FB15K-237-20",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/FB15k237_20/best_checkpoint.pth",
+        "sha256": "6131495443db6214db11bef548169b92b20328718eadce28f718f74545b9956f",
+        "name": "FB15k237_20",
+        "class": "FB15k237_20",
+        "version": null,
+        "epochs": 1,
+        "batches_per_epoch": null,
+        "data": "data/native_sources/FB15K-237-20",
+        "original_raw_available": true
+      }
+    },
+    "NELL23K": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_NELL23K_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "eb9fa7a3151de4e8acde755ed2fd2241483a2d270f1dc23f334d8cb4a00b9f34"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/NELL23K/best_checkpoint.pth",
+        "sha256": "89cb7b14f5940f3b0918841d886e2c2a1ccbc7f7286b055eb4b63d1a2b15777e",
+        "epoch": 1,
+        "config": "configs/motif/NELL23K.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/NELL23K/best_checkpoint.pth",
+        "sha256": "3ddee9c67e9753cea0d3a123034e8c2ecdb198e24e2635b8accf43068d970923",
+        "epoch": 3,
+        "config": "configs/trix/NELL23K.json"
+      },
+      "native_data": "data/native_sources/NELL23K",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/NELL23k/best_checkpoint.pth",
+        "sha256": "5de6393de218617d479a257c4377987dbda991edc50b8b9e3a35783f0e6c4cbb",
+        "name": "NELL23k",
+        "class": "NELL23k",
+        "version": null,
+        "epochs": 3,
+        "batches_per_epoch": null,
+        "data": "data/native_sources/NELL23K",
+        "original_raw_available": true
+      }
+    },
+    "fb237_v1_ind": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_fb237_v1_ind_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "3a9dd3d0e906ed8ed7fdb8fa99da1de568546714c62d6db01b6e3e8c9536a503"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/fb237_v1_ind/best_checkpoint.pth",
+        "sha256": "678b589fe72c9df5163993186528bd47a2dac49e531649cc0e0bd970b584b978",
+        "epoch": 1,
+        "config": "configs/motif/fb237_v1_ind.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/fb237_v1_ind/best_checkpoint.pth",
+        "sha256": "2e83491ecb0eb531b62b5213b8ce08eaa3dabb19ffbfd9c370fb01bb38582b55",
+        "epoch": 1,
+        "config": "configs/trix/fb237_v1_ind.json"
+      },
+      "native_data": "data/native_sources/fb237_v1_ind",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/FB15k237Inductive_v1/best_checkpoint.pth",
+        "sha256": "75346b9ddfdd484eccfacf3a8924f6eba949cc43e26a90e62436042f4509b88e",
+        "name": "FB15k237Inductive_v1",
+        "class": "FB15k237Inductive",
+        "version": "v1",
+        "epochs": 1,
+        "batches_per_epoch": null,
+        "data": "data/native_sources/fb237_v1_ind",
+        "original_raw_available": true
+      }
+    },
+    "fb237_v4_ind": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_fb237_v4_ind_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "68b3f6072b8cf4f969c6882567eb2fc6cfc052b1651c3935209272b40073ba33"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/fb237_v4_ind/best_checkpoint.pth",
+        "sha256": "1898dac9d1096d75067aedaf5fe7abe2b189c795d3dbf4047f52a43e4da0a9e0",
+        "epoch": 1,
+        "config": "configs/motif/fb237_v4_ind.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/fb237_v4_ind/best_checkpoint.pth",
+        "sha256": "ebd74c236c7205ad22e06d38d49a67ce98376478488e53ced2cc02b8a96f4fcc",
+        "epoch": 1,
+        "config": "configs/trix/fb237_v4_ind.json"
+      },
+      "native_data": "data/native_sources/fb237_v4_ind",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/FB15k237Inductive_v4/best_checkpoint.pth",
+        "sha256": "81732f7a9682eb15a34be66666a9a1b283704b5a5c5fe831836756c02806002f",
+        "name": "FB15k237Inductive_v4",
+        "class": "FB15k237Inductive",
+        "version": "v4",
+        "epochs": 1,
+        "batches_per_epoch": null,
+        "data": "data/native_sources/fb237_v4_ind",
+        "original_raw_available": false
+      }
+    },
+    "ILPC-small": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_ILPC-small_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "b68dc48aab84895f01a7b837a9c0a1e6179d8d333b3158f2669f89641b48904d"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/ILPC-small/best_checkpoint.pth",
+        "sha256": "c9bd2d50afc68a01c320f666ceeaea7d1c2461975181a8a7efe0f6b62895b7b8",
+        "epoch": 3,
+        "config": "configs/motif/ILPC-small.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/ILPC-small/best_checkpoint.pth",
+        "sha256": "5482af21e3a38ce35e5c7a867873a64e3dc779f19b97f654c8216dc1ace7b3ad",
+        "epoch": 3,
+        "config": "configs/trix/ILPC-small.json"
+      },
+      "native_data": "data/native_sources/ILPC-small",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/ILPC2022_small/best_checkpoint.pth",
+        "sha256": "a18138d466829b3c95f0493f7855d7f6034e544cc70af6944beaca0077986567",
+        "name": "ILPC2022_small",
+        "class": "ILPC2022",
+        "version": "small",
+        "epochs": 3,
+        "batches_per_epoch": null,
+        "data": "data/native_sources/ILPC-small",
+        "original_raw_available": false
+      }
+    },
+    "nell_v3_ind": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_nell_v3_ind_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "2fa23be620208ca7362f90c74470127eb1f766863a8125a4b1329bdec06cc91b"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/nell_v3_ind/best_checkpoint.pth",
+        "sha256": "3dd609a7ebf10da1b162a04cdf88a6e11098676a4cce7f2ee3837aa8b724b7c7",
+        "epoch": 2,
+        "config": "configs/motif/nell_v3_ind.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/nell_v3_ind/best_checkpoint.pth",
+        "sha256": "f24b190932f4632aedc6a92a9e9169a6e8e4c27ced630aea25f155679c9c959c",
+        "epoch": 3,
+        "config": "configs/trix/nell_v3_ind.json"
+      },
+      "native_data": "data/native_sources/nell_v3_ind",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/NELLInductive_v3/best_checkpoint.pth",
+        "sha256": "801dfffa8537bbbd5f3ff9ee255e1ed84ae94cf9e572e566487fd1935e557a49",
+        "name": "NELLInductive_v3",
+        "class": "NELLInductive",
+        "version": "v3",
+        "epochs": 3,
+        "batches_per_epoch": null,
+        "data": "data/native_sources/nell_v3_ind",
+        "original_raw_available": false
+      }
+    },
+    "nell_v4_ind": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_nell_v4_ind_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "ce82902e7b67fb647e07e9ab8acca83f69373af3edd97cba0641674ced0c4d6e"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/nell_v4_ind/best_checkpoint.pth",
+        "sha256": "47bb60a84226e88d47d5f6058b723577307898f75137c0bd87799049ad5ebf54",
+        "epoch": 3,
+        "config": "configs/motif/nell_v4_ind.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/nell_v4_ind/best_checkpoint.pth",
+        "sha256": "dc6ff781b22a75c771648f3db1f92d97af8bf307a6f15c86420c80d1783e5cb0",
+        "epoch": 1,
+        "config": "configs/trix/nell_v4_ind.json"
+      },
+      "native_data": "data/native_sources/nell_v4_ind",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/NELLInductive_v4/best_checkpoint.pth",
+        "sha256": "90041049693fd0bb9a18de66a5e87b394b38c228286688187b6d3f720feb2eaa",
+        "name": "NELLInductive_v4",
+        "class": "NELLInductive",
+        "version": "v4",
+        "epochs": 3,
+        "batches_per_epoch": null,
+        "data": "data/native_sources/nell_v4_ind",
+        "original_raw_available": false
+      }
+    },
+    "codex-s": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_codex-s_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "2f211007373c1f4b47e3f997ed9f279e42dbe021da68a498f10853cb735865d7"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/codex-s/best_checkpoint.pth",
+        "sha256": "7b22c3119413d19e5232dba1ae589dfdf309baee188a1e9e3bfd93cb0fb2b5f2",
+        "epoch": 1,
+        "config": "configs/motif/codex-s.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/codex-s/best_checkpoint.pth",
+        "sha256": "41fc36917821806f5c22ba48fd70d0a6d0352462da68989ec6e5324a0334b036",
+        "epoch": 1,
+        "config": "configs/trix/codex-s.json"
+      },
+      "native_data": "data/native_sources/codex-s",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/CoDExSmall/best_checkpoint.pth",
+        "sha256": "68d76ee68bcc9ffda00eb702206326cbef28d187c0c31378d4f58ca21419a589",
+        "name": "CoDExSmall",
+        "class": "CoDExSmall",
+        "version": null,
+        "epochs": 1,
+        "batches_per_epoch": 4000,
+        "data": "data/native_sources/codex-s",
+        "original_raw_available": true
+      }
+    },
+    "NELL-995": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_NELL-995_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "f4ea6aaf55593859fa3b2e2bb93e37e14654a5ce98f60c583838994c6c62aacf"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/NELL-995/best_checkpoint.pth",
+        "sha256": "fdabe385fd4a2cab34730101cc4e876d48fada0c9904e80ad23f7dee28716ded",
+        "epoch": 1,
+        "config": "configs/motif/NELL-995.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/NELL-995/best_checkpoint.pth",
+        "sha256": "a4bcd976325419215d471bcb39ae402b481aeedea1def331dad3035e36cdb5bf",
+        "epoch": 1,
+        "config": "configs/trix/NELL-995.json"
+      },
+      "native_data": "data/native_sources/NELL-995",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/NELL995/best_checkpoint.pth",
+        "sha256": "a7112783c24e9456d68c87a83c420773efac1336167cb0e3f3ca205fd0b401a7",
+        "name": "NELL995",
+        "class": "NELL995",
+        "version": null,
+        "epochs": 1,
+        "batches_per_epoch": null,
+        "data": "data/ultra_source_overrides/NELL-995",
+        "original_raw_available": true
+      }
+    },
+    "fb237_v2_ind": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_fb237_v2_ind_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "b9733ba4c06cd39a14e0d31cd9628fff3a0da45d36eb57a55902fb161fa0ab26"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/fb237_v2_ind/best_checkpoint.pth",
+        "sha256": "852cd752fb03fb296cdd4fcc3c2a2819552e118a5ddd237add022a7bc2769b0b",
+        "epoch": 1,
+        "config": "configs/motif/fb237_v2_ind.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/fb237_v2_ind/best_checkpoint.pth",
+        "sha256": "6e2aa5620e158190db0a167d1b07bc1bf9148f78b441c94b0fff15b3c5cbf239",
+        "epoch": 1,
+        "config": "configs/trix/fb237_v2_ind.json"
+      },
+      "native_data": "data/native_sources/fb237_v2_ind",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/FB15k237Inductive_v2/best_checkpoint.pth",
+        "sha256": "20cfebc9341ab8836e28caf47d6ab35435bf0e3781b5df9988fe6e8386b827d6",
+        "name": "FB15k237Inductive_v2",
+        "class": "FB15k237Inductive",
+        "version": "v2",
+        "epochs": 1,
+        "batches_per_epoch": null,
+        "data": "data/native_sources/fb237_v2_ind",
+        "original_raw_available": false
+      }
+    },
+    "ILPC-large": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_ILPC-large_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "75b13a958f89f62c4875779df9f4675439eebaf5473d921b72db14d8d2e25205"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/ILPC-large/best_checkpoint.pth",
+        "sha256": "7bf5dc3d11c948ca2f864809fc4318345005087dda571c07c827e189fd6fe39c",
+        "epoch": 1,
+        "config": "configs/motif/ILPC-large.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/ILPC-large/best_checkpoint.pth",
+        "sha256": "7e421212bb11a2bb1e103df8a7c42327c76a0a8c9bb70c391ab0b8560dedfb3f",
+        "epoch": 1,
+        "config": "configs/trix/ILPC-large.json"
+      },
+      "native_data": "data/native_sources/ILPC-large",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/ILPC2022_large/best_checkpoint.pth",
+        "sha256": "848d03482c210b812017b9d17e88150a71abe7d1ef07d9a9bac3566ab1300774",
+        "name": "ILPC2022_large",
+        "class": "ILPC2022",
+        "version": "large",
+        "epochs": 1,
+        "batches_per_epoch": 1000,
+        "data": "data/native_sources/ILPC-large",
+        "original_raw_available": false
+      }
+    },
+    "WD-singer": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_WD-singer_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "507596dadc8a3473d1f200314e141212a113889f90747aa8d9705972b0bbd48d"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/WD-singer/best_checkpoint.pth",
+        "sha256": "c851743d5919241eeb38e00889397b6161f236d758f7c49505d00df3c1b938d7",
+        "epoch": 3,
+        "config": "configs/motif/WD-singer.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/WD-singer/best_checkpoint.pth",
+        "sha256": "aa157073a0443d8f9ac5e68ab145d409bfecf1ada264e49cab23f882931652ac",
+        "epoch": 2,
+        "config": "configs/trix/WD-singer.json"
+      },
+      "native_data": "data/native_sources/WD-singer",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/WDsinger/best_checkpoint.pth",
+        "sha256": "24a7cae1e3ce383cb0c8b3745ade993c3a1ae94849b23575a3e70347f685d858",
+        "name": "WDsinger",
+        "class": "WDsinger",
+        "version": null,
+        "epochs": 3,
+        "batches_per_epoch": null,
+        "data": "data/native_sources/WD-singer",
+        "original_raw_available": true
+      }
+    },
+    "ConceptNet": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_ConceptNet_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "bbf6631184ee5a7e09fd767fc128d4be8eed3060b4e37ebf7cde6519fef5fb12"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/ConceptNet/best_checkpoint.pth",
+        "sha256": "c980666b1cd8692b564574a45d667590a08f1f2e1488b8648d6d282ebbb6ec2a",
+        "epoch": 1,
+        "config": "configs/motif/ConceptNet.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/ConceptNet/best_checkpoint.pth",
+        "sha256": "42d74ca9eda9b9ae662ab62f99234fa06fce4a94311dd59df4be0378f6093231",
+        "epoch": 1,
+        "config": "configs/trix/ConceptNet.json"
+      },
+      "native_data": "data/native_sources/ConceptNet",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/ConceptNet100k/best_checkpoint.pth",
+        "sha256": "e28e0877cf8ca611625b6e1ca445de328ef9ec73a98c64703dbcb0f2307ab8a0",
+        "name": "ConceptNet100k",
+        "class": "ConceptNet100k",
+        "version": null,
+        "epochs": 1,
+        "batches_per_epoch": 2000,
+        "data": "data/native_sources/ConceptNet",
+        "original_raw_available": false
+      }
+    },
+    "WN18RR_v2_ind": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_WN18RR_v2_ind_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "49276ad04b6c101cafd1310d4b4a78bac8112689859e8a6306d47ab58d358ea8"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/WN18RR_v2_ind/best_checkpoint.pth",
+        "sha256": "02293a0ccba6701b7bd54f188ee693fac7bb9ccd41abd634020144e00ea22060",
+        "epoch": 1,
+        "config": "configs/motif/WN18RR_v2_ind.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/WN18RR_v2_ind/best_checkpoint.pth",
+        "sha256": "5eb96a47bc64dc18b7865a584423d895014b3f7dbbd479c70bd0593eb8aab645",
+        "epoch": 1,
+        "config": "configs/trix/WN18RR_v2_ind.json"
+      },
+      "native_data": "data/native_sources/WN18RR_v2_ind",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/WN18RRInductive_v2/best_checkpoint.pth",
+        "sha256": "be1d6c4351f88970c20adfcdc7790f17edf1e5154b49ec4281e61dba58562435",
+        "name": "WN18RRInductive_v2",
+        "class": "WN18RRInductive",
+        "version": "v2",
+        "epochs": 1,
+        "batches_per_epoch": null,
+        "data": "data/native_sources/WN18RR_v2_ind",
+        "original_raw_available": false
+      }
+    },
+    "FB15K-237-50": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_FB15K-237-50_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "f9b97d942913431310445bdc2dfdb46aa14ebc3d2bf3d360d9eeb294bd6df5af"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/FB15K-237-50/best_checkpoint.pth",
+        "sha256": "075f297e8238a7232ec083285387b75ccf7a871594e88535fa71eb06a33fecf1",
+        "epoch": 1,
+        "config": "configs/motif/FB15K-237-50.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/FB15K-237-50/best_checkpoint.pth",
+        "sha256": "f80a9156cfebed05483153f86c2942c20f5d229fe4e647535d469e868167287b",
+        "epoch": 1,
+        "config": "configs/trix/FB15K-237-50.json"
+      },
+      "native_data": "data/native_sources/FB15K-237-50",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/FB15k237_50/best_checkpoint.pth",
+        "sha256": "91bd445629f8c53fbe26a05c383206e40db71c0e0139dfb11417e113f63dba40",
+        "name": "FB15k237_50",
+        "class": "FB15k237_50",
+        "version": null,
+        "epochs": 1,
+        "batches_per_epoch": 1000,
+        "data": "data/native_sources/FB15K-237-50",
+        "original_raw_available": true
+      }
+    },
+    "WN18RR_v3_ind": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_WN18RR_v3_ind_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "1a783b4d5d4847c8b1e3968c1feec6107d0453628b2e33f6126abb25af431bc0"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/WN18RR_v3_ind/best_checkpoint.pth",
+        "sha256": "88e5f7391cb3ae0e7d16df1e09d2972a9ad9418290a552a61be08ae7bf6a2eff",
+        "epoch": 1,
+        "config": "configs/motif/WN18RR_v3_ind.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/WN18RR_v3_ind/best_checkpoint.pth",
+        "sha256": "bef93696a151be2cf22def3699a960c8d39dad25574e723113b369709d3cfc31",
+        "epoch": 1,
+        "config": "configs/trix/WN18RR_v3_ind.json"
+      },
+      "native_data": "data/native_sources/WN18RR_v3_ind",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/WN18RRInductive_v3/best_checkpoint.pth",
+        "sha256": "74ffa30a13a7b93052029bd6e2ea9090a47ed3cbac6fce09cf3a7183b2fc1332",
+        "name": "WN18RRInductive_v3",
+        "class": "WN18RRInductive",
+        "version": "v3",
+        "epochs": 1,
+        "batches_per_epoch": null,
+        "data": "data/native_sources/WN18RR_v3_ind",
+        "original_raw_available": false
+      }
+    },
+    "WN18RR_v1_ind": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_WN18RR_v1_ind_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "c29a2cc7ebd97b8e6ade9dc15ca328c98b0f877b1ce1c22f37c57d4574a1d076"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/WN18RR_v1_ind/best_checkpoint.pth",
+        "sha256": "379232d1f6764284fd4637626cac30ed00b0edd7189e6d559180c137e8467eae",
+        "epoch": 1,
+        "config": "configs/motif/WN18RR_v1_ind.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/WN18RR_v1_ind/best_checkpoint.pth",
+        "sha256": "2673b71185ac5ba6446435aa78a38f40ff98512fabf0466a2b958439c2298975",
+        "epoch": 1,
+        "config": "configs/trix/WN18RR_v1_ind.json"
+      },
+      "native_data": "data/native_sources/WN18RR_v1_ind",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/WN18RRInductive_v1/best_checkpoint.pth",
+        "sha256": "ab5e6ef311e7e14b1db042c2a4214dbe16c9258ea117ab9c357cddde0defc0c9",
+        "name": "WN18RRInductive_v1",
+        "class": "WN18RRInductive",
+        "version": "v1",
+        "epochs": 1,
+        "batches_per_epoch": null,
+        "data": "data/native_sources/WN18RR_v1_ind",
+        "original_raw_available": false
+      }
+    },
+    "WN18RR_v4_ind": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_WN18RR_v4_ind_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "6927f927f05c785e34d4ff590be009d6ee3acee4ff8f5e4ca51ad87fab536c6c"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/WN18RR_v4_ind/best_checkpoint.pth",
+        "sha256": "51cc59750c3f73d7a247788279bc68f0247120a9b6d90270cc59f48c73f7e21b",
+        "epoch": 1,
+        "config": "configs/motif/WN18RR_v4_ind.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/WN18RR_v4_ind/best_checkpoint.pth",
+        "sha256": "0f56bd6b2fb077609cd26650a0b5402410e2717844c2b0c3f34a251683917a9b",
+        "epoch": 1,
+        "config": "configs/trix/WN18RR_v4_ind.json"
+      },
+      "native_data": "data/native_sources/WN18RR_v4_ind",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/WN18RRInductive_v4/best_checkpoint.pth",
+        "sha256": "fc3c0be521ecd3b8b981360e75caeed382271660d756a20c1935b9f96f536d05",
+        "name": "WN18RRInductive_v4",
+        "class": "WN18RRInductive",
+        "version": "v4",
+        "epochs": 1,
+        "batches_per_epoch": null,
+        "data": "data/native_sources/WN18RR_v4_ind",
+        "original_raw_available": false
+      }
+    },
+    "WN18RR": {
+      "kgicl": {
+        "checkpoint": "source_models/kgicl/_data_WN18RR_dim_32_layer_6_rel_layer_3__/model_best.tar",
+        "sha256": "2b0bbec96fd794f5e4092ab330a3b22a41ad78dea574e0ea8fe027ff73ee8c10"
+      },
+      "motif": {
+        "checkpoint": "source_models/motif/WN18RR/best_checkpoint.pth",
+        "sha256": "226566a1f7baa8931d64b1047b600cb753f9926f9b90c8269ea352d077116c5e",
+        "epoch": 1,
+        "config": "configs/motif/WN18RR.json"
+      },
+      "trix": {
+        "checkpoint": "source_models/trix/WN18RR/best_checkpoint.pth",
+        "sha256": "74c7a63976b703cc0069b4e4a420dff913f754539048c90cce2e13ef220af91d",
+        "epoch": 1,
+        "config": "configs/trix/WN18RR.json"
+      },
+      "native_data": "data/native_sources/WN18RR",
+      "ultra": {
+        "checkpoint": "source_models/ultra/Ultra/WN18RR/best_checkpoint.pth",
+        "sha256": "7bacd65a3afcd3a62558aaf7e94675aebb03852c0d0f7e9e4d4b36464e580607",
+        "name": "WN18RR",
+        "class": "WN18RR",
+        "version": null,
+        "epochs": 1,
+        "batches_per_epoch": null,
+        "data": "data/native_sources/WN18RR",
+        "original_raw_available": false
+      }
+    }
+  }
+}

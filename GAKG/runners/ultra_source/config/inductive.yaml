@@ -1,0 +1,46 @@
+output_dir: output
+
+dataset:
+  class: {{ dataset }}
+  root: data
+  version: {{ version }}
+
+model:
+  class: Ultra
+  relation_model:
+    class: RelNBFNet
+    input_dim: 64
+    hidden_dims: [64, 64, 64, 64, 64, 64]
+    message_func: distmult
+    aggregate_func: sum
+    short_cut: yes
+    layer_norm: yes
+  entity_model:
+    class: EntityNBFNet
+    input_dim: 64
+    hidden_dims: [64, 64, 64, 64, 64, 64]
+    message_func: distmult
+    aggregate_func: sum
+    short_cut: yes
+    layer_norm: yes
+
+task:
+  name: InductiveInference
+  num_negative: 256
+  strict_negative: yes
+  adversarial_temperature: 1
+  metric: [mrr, hits@1, hits@5, hits@10, hits@50, hits@100]
+
+optimizer:
+  class: AdamW
+  lr: 1.0e-5
+
+train:
+  gpus: {{ gpus }}
+  batch_size: 1024
+  num_epoch: {{ epochs }}
+  log_interval: 100
+  batch_per_epoch: {{ bpe }}
+  #logger: wandb
+
+checkpoint: {{ ckpt }}

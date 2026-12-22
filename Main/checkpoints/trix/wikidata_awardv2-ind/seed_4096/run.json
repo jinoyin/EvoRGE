@@ -1,0 +1,112 @@
+{
+  "arguments": {
+    "dataset": "LocalIngram",
+    "version": "wikidata_awardv2-ind",
+    "checkpoint": "backbones/trix/ckpts/model_epoch_4.pth",
+    "rank": 2,
+    "alpha": 2.0,
+    "save_path": "Main/checkpoints/trix/wikidata_awardv2-ind/seed_4096",
+    "device": null,
+    "eval_run": null,
+    "fallback_run": null,
+    "data_root": "data",
+    "batch_size": 512,
+    "num_experts": 8,
+    "grouping": "embedding",
+    "embedding_anchors": 8,
+    "probe_count": 24,
+    "probe_scale": 1.0,
+    "generations": 75,
+    "population_size": 6,
+    "seed": 4096,
+    "group_seed": null,
+    "random_group_sizes": null,
+    "linear_sigma": 0.03,
+    "embedding_sigma": 0.1,
+    "layernorm_sigma": 0.03,
+    "eval_test": true
+  },
+  "config": {
+    "output_dir": "output",
+    "dataset": {
+      "class": "LocalIngram",
+      "root": "data",
+      "version": "wikidata_awardv2-ind"
+    },
+    "model": {
+      "class": "TRIX",
+      "relation_model": {
+        "class": "NBFNet",
+        "input_dim": 32,
+        "hidden_dims": [
+          32,
+          32,
+          32
+        ],
+        "message_func": "distmult",
+        "aggregate_func": "sum",
+        "short_cut": true,
+        "layer_norm": true
+      },
+      "entity_model_1": {
+        "class": "IndNBFNet",
+        "input_dim": 32,
+        "hidden_dims": [
+          32,
+          32
+        ],
+        "message_func": "distmult",
+        "aggregate_func": "sum",
+        "short_cut": true,
+        "layer_norm": true
+      },
+      "entity_model_2": {
+        "class": "IndNBFNet",
+        "input_dim": 32,
+        "hidden_dims": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "message_func": "distmult",
+        "aggregate_func": "sum",
+        "short_cut": true,
+        "layer_norm": true
+      }
+    },
+    "task": {
+      "name": "InductiveInference",
+      "num_negative": 512,
+      "strict_negative": true,
+      "adversarial_temperature": 1,
+      "metric": [
+        "mr",
+        "mrr",
+        "hits@1",
+        "hits@3",
+        "hits@10",
+        "hits@10_50",
+        "log-discount"
+      ]
+    },
+    "optimizer": {
+      "class": "AdamW",
+      "lr": 0.0005
+    },
+    "train": {
+      "gpus": [
+        0
+      ],
+      "batch_size": 512,
+      "num_epoch": 0,
+      "log_interval": 100,
+      "batch_per_epoch": null
+    },
+    "checkpoint": "backbones/trix/ckpts/model_epoch_4.pth"
+  },
+  "checkpoint": "backbones/trix/ckpts/model_epoch_4.pth",
+  "checkpoint_sha256": "90db212cce3184ea3d5fbf9cad69bc0cce5322e8b0292b2af6d0e0f3de023f0e",
+  "fitness": "log-discount",
+  "objective": "mrr"
+}
